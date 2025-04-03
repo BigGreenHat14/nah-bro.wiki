@@ -27,7 +27,7 @@ what was the (number) thing you said (index) # Get character of string
 
 (index) needs more character development # Convert to character (decimal)
 
-(index) said he has a lot of (girls or guys) if he is lying i would #(if true) [#(if false)] [#comments] # If <= 0
+(index) said (he or she) has a lot of (girls or guys) if (he or she) is lying i would #(if true) [#(if false)] [#comments] # If <= 0
 
 (index) has too much main character energy # Convert to UTF-8 (ascii) code
 
