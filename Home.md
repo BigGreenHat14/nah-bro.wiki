@@ -1,7 +1,7 @@
 # Hey
 you probably here because you forgot an instruction or something, here's some references
 
-`
+`text
 (number) my ass #Append to stack
 (index) go touch grass # Print
 make (op1) fuck (op2) # Add
