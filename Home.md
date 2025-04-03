@@ -1,7 +1,8 @@
 # Hey
 you probably here because you forgot an instruction or something, here's some references
 
-`(number) my ass #Append to stack
+`
+(number) my ass #Append to stack
 (index) go touch grass # Print
 make (op1) fuck (op2) # Add
 (op1) and (op2) had a miscarriage # Subtract
@@ -25,4 +26,5 @@ Number in instruction example:
 1-3 becomes [1,2,3]
 1x3 becomes [1,1,1]
 
-Top value of the stack is 0`
+Top value of the stack is 0
+`
